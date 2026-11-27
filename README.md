@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 2026.11.27
 # spade-one-tycoon_app
 안녕하세요
